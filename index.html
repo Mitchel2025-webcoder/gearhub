@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GearHub | Laptops, Phones & Gadgets</title>
+    <meta name="description"
+        content="Shop the latest laptops, smartphones, headphones and smartwatches at GearHub. Search, compare and add your favorite gadgets to your cart in seconds.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <a href="#main">Skip to main content</a>
+    <header>
+        <a href="index.html">GearHub</a>
+        <nav aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#wishlist">Wishlist</a></li>
+                <li><a href="#cart">Cart</a></li>
+            </ul>
+        </nav>
+        <form role="search">
+            <label for="search" class="visually-hidden">Search Products</label>
+            <input type="search" id="search" name="q" placeholder="Search for laptops, phones, etc.">
+            <button type="submit">Search</button>
+        </form>
+    </header>
+    <main id="main">
+        <section class="hero" id="hero" aria-labelledby="hero-title">
+            <h1 id="hero-title">GearHub</h1>
+            <p>Your surest plug for the latest phones, laptops, and other gadgets.</p>
+            <a href="#shop">Shop</a>
+        </section>
+        <section id="category" class="category" aria-labelledby="category-title">
+            <h2 id="category-title">Shop by category</h2>
+            <ul>
+                <li><a href="#laptops">Laptops</a></li>
+                <li><a href="#phones">Phones</a></li>
+                <li><a href="#audio">Audio</a></li>
+                <li><a href="#smartwatches">Smartwatches</a></li>
+                <li><a href="#accessories">Accessories</a></li>
+            </ul>
+        </section>
+        <section aria-labelledby="featured-title">
+            <h2 id="featured-title">Featured Gadgets</h2>
+            <ul id="featured-products"></ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 GearHub.</p>
+        <p>Designed and built by Mitchel Chris.</p>
+    </footer>
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
