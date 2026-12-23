@@ -11,10 +11,10 @@
 </head>
 
 <body>
-    <a href="#main">Skip to main content</a>
-    <header>
-        <a href="index.html">GearHub</a>
-        <nav aria-label="Main">
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <header class="site-header">
+        <a href="index.html" class="logo">GearHub</a>
+        <nav aria-label="Main" class="site-nav">
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="#shop">Shop</a></li>
@@ -22,17 +22,21 @@
                 <li><a href="#cart">Cart</a></li>
             </ul>
         </nav>
-        <form role="search">
+        <form role="search" class="search-form">
             <label for="search" class="visually-hidden">Search Products</label>
             <input type="search" id="search" name="q" placeholder="Search for laptops, phones, etc.">
-            <button type="submit">Search</button>
+            <button type="submit" class="button">Search</button>
         </form>
     </header>
     <main id="main">
         <section class="hero" id="hero" aria-labelledby="hero-title">
-            <h1 id="hero-title">GearHub</h1>
-            <p>Your surest plug for the latest phones, laptops, and other gadgets.</p>
-            <a href="#shop">Shop</a>
+            <p class="eyebrow">New arrivals</p>
+            <h1 id="hero-title">Your next favorite gadget is here</h1>
+            <p class="hero-text">Your surest plug for the latest phones, laptops, and other gadgets.</p>
+            <div class="hero-actions">
+                <a href="#shop" class="button">Shop now</a>
+                <a href="#category" class="button button--secondary">Browse categories</a>
+            </div>
         </section>
         <section id="category" class="category" aria-labelledby="category-title">
             <h2 id="category-title">Shop by category</h2>
