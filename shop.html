@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | GearHub</title>
+    <meta name="description" content="Browse every phone, laptop, audio device, smartwatch and accessory at GearHub.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <header class="site-header">
+        <a href="index.html" class="logo">GearHub</a>
+        <nav aria-label="Main" class="site-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" aria-current="page">Shop</a></li>
+                <li><a href="#wishlist">Wishlist</a></li>
+                <li><a href="#cart">Cart</a></li>
+            </ul>
+        </nav>
+        <form role="search" class="search-form">
+            <label for="search" class="visually-hidden">Search Products</label>
+            <input type="search" id="search" name="q" placeholder="Search for laptops, phones, etc.">
+            <button type="submit" class="button">Search</button>
+        </form>
+    </header>
+    <main id="main">
+        <section class="section" aria-labelledby="shop-title">
+            <h1 id="shop-title">Shop all gadgets</h1>
+            <p>Browse every phone, laptop, audio device, smartwatch and accessory in one place.</p>
+        </section>
+        <div class="section shop-layout">
+            <aside class="filters" aria-labelledby="filters-title">
+                <h2 id="filters-title">Filters</h2>
+                <form action="shop.html" class="filter-form" id="filter-form" method="get">
+                    <fieldset>
+                        <legend>Category</legend>
+                        <label><input type="radio" name="category" value="" checked> All</label>
+                        <label><input type="radio" name="category" value="laptops"> Laptops</label>
+                        <label><input type="radio" name="category" value="phones"> Phones</label>
+                        <label><input type="radio" name="category" value="audio"> Audio</label>
+                        <label><input type="radio" name="category" value="smartwatches"> Smartwatches</label>
+                        <label><input type="radio" name="category" value="accessories"> Accessories</label>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Price (₦)</legend>
+                        <label>Minimum
+                            <input type="number" name="minPrice" min="0" placeholder="0">
+                        </label>
+                        <label>Maximum
+                            <input type="number" name="maxPrice" min="0" placeholder="3000000">
+                        </label>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Availability</legend>
+                        <label><input type="checkbox" name="inStock" value="true"> In stock only</label>
+                    </fieldset>
+                    <div class="form-field">
+                        <label for="sort">Sort by</label>
+                        <select name="sort" id="sort">
+                            <option value="featured">Featured first</option>
+                            <option value="price-asc">Price: low to high</option>
+                            <option value="price-desc">Price: high to low</option>
+                            <option value="rating">Top rated</option>
+                            <option value="name">Name: A to Z</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="button">Apply filters</button>
+                    <a href="shop.html" class="button button--secondary">Clear filters</a>
+                </form>
+            </aside>
+
+            <section class="shop-results" aria-labelledby="results-title">
+                <h2 id="results-title">All products</h2>
+                <p class="results-count">3 products</p>
+                <ul id="product-list" class="product-grid">
+                    <li>
+                        <article class="product-card">
+                            <img src="assets/images/samsung-galaxy-s25-ultra.jpg" alt="Samsung Galaxy S25 Ultra"
+                                width="400" height="400" loading="lazy">
+                            <div class="product-card__body">
+                                <h3><a href="product.html?id=1" class="product-card__link">Samsung Galaxy S25 Ultra</a>
+                                </h3>
+                                <p class="product-rating">
+                                    <span aria-hidden="true">★</span> 4.8
+                                    <span class="visually-hidden">out of 5 stars</span>
+                                    (126 reviews)
+                                </p>
+                                <p class="product-price">₦1,465,000</p>
+                            </div>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="product-card">
+                            <img src="assets/images/samsung-galaxy-s25-ultra.jpg" alt="Samsung Galaxy S25 Ultra"
+                                width="400" height="400" loading="lazy">
+                            <div class="product-card__body">
+                                <h3><a href="product.html?id=1" class="product-card__link">Samsung Galaxy S25 Ultra</a>
+                                </h3>
+                                <p class="product-rating">
+                                    <span aria-hidden="true">★</span> 4.8
+                                    <span class="visually-hidden">out of 5 stars</span>
+                                    (126 reviews)
+                                </p>
+                                <p class="product-price">₦1,465,000</p>
+                            </div>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="product-card">
+                            <img src="assets/images/samsung-galaxy-s25-ultra.jpg" alt="Samsung Galaxy S25 Ultra"
+                                width="400" height="400" loading="lazy">
+                            <div class="product-card__body">
+                                <h3><a href="product.html?id=1" class="product-card__link">Samsung Galaxy S25 Ultra</a>
+                                </h3>
+                                <p class="product-rating">
+                                    <span aria-hidden="true">★</span> 4.8
+                                    <span class="visually-hidden">out of 5 stars</span>
+                                    (126 reviews)
+                                </p>
+                                <p class="product-price">₦1,465,000</p>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </section>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 GearHub.</p>
+        <p>Designed and built by Mitchel Chris.</p>
+    </footer>
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

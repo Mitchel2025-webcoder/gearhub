@@ -114,6 +114,11 @@ a:focus-visible {
     color: var(--color-accent-strong);
 }
 
+.site-nav a[aria-current="page"] {
+    color: var(--color-accent-strong);
+    font-weight: 700;
+}
+
 .search-form {
     display: flex;
     gap: 0.5rem;
@@ -207,6 +212,11 @@ a:focus-visible {
     margin: 0 0 1.5rem;
     font-size: 1.75rem;
     line-height: 1.2;
+}
+
+.filters h2 {
+    margin: 0 0 1rem;
+    font-size: 1.25rem;
 }
 
 .category-list {
@@ -324,6 +334,11 @@ a:focus-visible {
     margin-top: auto;
 }
 
+.results-count {
+    margin: 0 0 1rem;
+    color: var(--color-muted);
+}
+
 /* --------- Footer ---------- */
 .site-footer {
     padding: 2rem 1.5rem;
@@ -338,6 +353,77 @@ a:focus-visible {
     margin: 0.25rem 0;
 }
 
+/* ------------ Shop page ----------- */
+.shop-layout {
+    display: grid;
+    gap: 2rem;
+}
+
+.filters {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 1.25rem;
+}
+
+.filter-form {
+    display: grid;
+    gap: 1.25rem;
+    accent-color: var(--color-accent-strong);
+}
+
+.filter-form fieldset {
+    border: 0;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+}
+
+.filter-form legend {
+    padding: 0;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.filter-form label:has(input[type="radio"]),
+.filter-form label:has(input[type="checkbox"]) {
+    display: flex;
+    gap: 0.5rem;
+    padding-block: 0.25rem;
+    cursor: pointer;
+    align-items: center;
+}
+
+.form-field,
+.filter-form label:has(input[type="number"]) {
+    display: grid;
+    gap: 0.25rem;
+    font-size: 0.875rem;
+}
+
+.filter-form label:has(input[type="number"]) {
+    margin-bottom: 0.75rem;
+}
+
+.filter-form input[type="number"],
+.filter-form select {
+    padding: 0.6rem 0.9rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    background: var(--color-bg);
+    width: 100%;
+}
+
+.filter-form input:focus-visible,
+.filter-form select:focus-visible {
+    outline: 2px solid var(--color-accent-strong);
+    outline-offset: 1px;
+}
+
+.filter-form .button {
+    text-align: center;
+}
+
 /* ------------ Responsive ----------- */
 @media (min-width: 52rem) {
     .search-form {
@@ -347,5 +433,10 @@ a:focus-visible {
     .search-form input {
         flex: none;
         width: 16rem;
+    }
+
+    .shop-layout {
+        grid-template-columns: 16rem 1fr;
+        align-items: start;
     }
 }
