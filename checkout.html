@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | GearHub</title>
+    <meta name="description" content="Enter your delivery details to complete your GearHub order.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <header class="site-header">
+        <a href="index.html" class="logo">GearHub</a>
+        <nav aria-label="Main" class="site-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="wishlist.html">Wishlist</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+        </nav>
+        <form role="search" class="search-form">
+            <label for="search" class="visually-hidden">Search Products</label>
+            <input type="search" id="search" name="q" placeholder="Search for laptops, phones, etc.">
+            <button type="submit" class="button">Search</button>
+        </form>
+    </header>
+    <main id="main">
+        <section class="section" aria-labelledby="checkout-title">
+            <h1 id="checkout-title">Checkout</h1>
+        </section>
+        <div class="section cart-layout">
+            <form class="checkout-form" method="post" id="checkout-form">
+                <fieldset>
+                    <legend>Contact Details</legend>
+                        <label>Full name
+                            <input type="text" name="fullName" autocomplete="name" required>
+                        </label>
+                        <label>Email address
+                            <input type="email" name="email" autocomplete="email" required>
+                        </label>
+                        <label>Phone number
+                            <input type="tel" name="phone" autocomplete="tel" required>
+                        </label>
+                </fieldset>
+                <fieldset>
+                    <legend>Delivery Address</legend>
+                        <label>Street address
+                            <input type="text" name="street" autocomplete="address-line1" required>
+                        </label>
+                        <label>City or town
+                            <input type="text" name="city" autocomplete="address-level2" required>
+                        </label>
+                        <label>State
+                            <input type="text" name="state" autocomplete="address-level1" required>
+                        </label>
+                        <label>Delivery notes (optional)
+                            <textarea name="notes" rows="3"></textarea>
+                        </label>
+                </fieldset>
+                <fieldset>
+                    <legend>Delivery method</legend>
+                        <label>
+                            <input type="radio" name="delivery" value="standard" checked>Standard delivery (5 working days) - ₦5,000
+                        </label>
+                        <label>
+                            <input type="radio" name="delivery" value="pickup">Store Pickup - Free
+                        </label>
+                </fieldset>
+                <p class="payment-note">You'll pay securely with Paystack after placing your order. We never see or store your card details.</p>
+                <button type="submit" class="button">Place order</button>
+            </form>
+            <aside class="cart-summary" aria-labelledby="summary-title">
+                <h2 id="summary-title">Order summary</h2>
+                <ul class="summary-items">
+                    <li>
+                        <span>Samsung Galaxy S25 Ultra × 1</span>
+                        <span>₦1,465,000</span>
+                    </li>
+                    <li>
+                        <span>Lenovo ThinkPad T14 Gen 6 × 2</span>
+                        <span>₦4,800,000</span>
+                    </li>
+                </ul>
+                <dl>
+                    <dt>Subtotal</dt>
+                    <dd>₦6,265,000</dd>
+                    <dt>Delivery</dt>
+                    <dd>₦5,000</dd>
+                    <dt class="summary-total">Total</dt>
+                    <dd class="summary-total">₦6,270,000</dd>
+                </dl>
+                <a href="cart.html" class="button button--secondary">Edit cart</a>
+            </aside>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 GearHub.</p>
+        <p>Designed and built by Mitchel Chris.</p>
+    </footer>
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
