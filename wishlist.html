@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your wishlist | GearHub</title>
+    <meta name="description" content="Products you've saved to your GearHub wishlist.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <header class="site-header">
+        <a href="index.html" class="logo">GearHub</a>
+        <nav aria-label="Main" class="site-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="wishlist.html" aria-current="page">Wishlist</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+        </nav>
+        <form role="search" class="search-form">
+            <label for="search" class="visually-hidden">Search Products</label>
+            <input type="search" id="search" name="q" placeholder="Search for laptops, phones, etc.">
+            <button type="submit" class="button">Search</button>
+        </form>
+    </header>
+    <main id="main">
+        <section class="section" aria-labelledby="wishlist-title">
+            <h1 id="wishlist-title">Your wishlist</h1>
+            <p>Products you've saved for later.</p>
+        </section>
+        <section class="section" aria-labelledby="saved-title">
+            <h2 id="saved-title" class="visually-hidden">Saved Products</h2>
+            <ul id="wishlist-list" class="product-grid">
+                <li>
+                    <article class="product-card">
+                        <img src="assets/images/samsung-galaxy-s25-ultra.jpg" alt="Samsung Galaxy S25 Ultra" width="400"
+                            height="400" loading="lazy">
+                        <div class="product-card__body">
+                            <h3><a href="product.html?id=1" class="product-card__link">Samsung Galaxy S25 Ultra</a>
+                            </h3>
+                            <p class="product-rating">
+                                <span aria-hidden="true">★</span> 4.8
+                                <span class="visually-hidden">out of 5 stars</span>
+                                (126 reviews)
+                            </p>
+                            <p class="product-price">₦1,465,000</p>
+                            <div class="product-card__actions">
+                                <button type="button" class="button">Add to cart
+                                    <span class="visually-hidden">Samsung Galaxy S25 Ultra</span>
+                                </button>
+                                <button type="button" class="link-button">Remove
+                                    <span class="visually-hidden">Samsung Galaxy S25 Ultra</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+                <li>
+                    <article class="product-card">
+                        <img src="assets/images/lenovo-thinkpad-t14-gen-6.jpg" alt="Lenovo ThinkPad T14 Gen 6"
+                            width="400" height="400" loading="lazy">
+                        <div class="product-card__body">
+                            <h3><a href="product.html?id=2" class="product-card__link">Lenovo ThinkPad T14 Gen 6</a>
+                            </h3>
+                            <p class="product-rating">
+                                <span aria-hidden="true">★</span> 4.6
+                                <span class="visually-hidden">out of 5 stars</span>
+                                (89 reviews)
+                            </p>
+                            <p class="product-price">₦2,400,000</p>
+                            <div class="product-card__actions">
+                                <button type="button" class="button">Add to cart
+                                    <span class="visually-hidden">Lenovo ThinkPad T14 Gen 6</span>
+                                </button>
+                                <button type="button" class="link-button">Remove
+                                    <span class="visually-hidden">Lenovo ThinkPad T14 Gen 6</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+            </ul>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 GearHub.</p>
+        <p>Designed and built by Mitchel Chris.</p>
+    </footer>
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

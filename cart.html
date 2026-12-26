@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your cart | GearHub</title>
+    <meta name="description" content="Review your items in your GearHub cart before you checkout.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <header class="site-header">
+        <a href="index.html" class="logo">GearHub</a>
+        <nav aria-label="Main" class="site-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="wishlist.html">Wishlist</a></li>
+                <li><a href="cart.html" aria-current="page">Cart</a></li>
+            </ul>
+        </nav>
+        <form role="search" class="search-form">
+            <label for="search" class="visually-hidden">Search Products</label>
+            <input type="search" id="search" name="q" placeholder="Search for laptops, phones, etc.">
+            <button type="submit" class="button">Search</button>
+        </form>
+    </header>
+    <main id="main">
+        <section class="section" aria-labelledby="cart-title">
+            <h1 id="cart-title">Your cart</h1>
+        </section>
+        <div class="section cart-layout">
+            <section class="cart-items" aria-labelledby="items-title">
+                <h2 id="items-title">Items</h2>
+                <ul class="cart-list">
+                    <li>
+                        <article class="cart-item">
+                            <img src="assets/images/samsung-galaxy-s25-ultra.jpg" alt="Samsung Galaxy S25 Ultra"
+                                width="96" height="96">
+                            <div class="cart-item__info">
+                                <h3><a href="product.html?id=1">Samsung Galaxy S25 Ultra</a></h3>
+                                <p class="cart-item__price">₦1,465,000 each</p>
+                            </div>
+                            <label class="cart-item__quantity">Quantity
+                                <span class="visually-hidden">for Samsung Galaxy S25 Ultra</span>
+                                <input type="number" name="quantity" min="1" max="12" value="1">
+                            </label>
+                            <p class="cart-item__total">₦1,465,000</p>
+                            <button type="button" class="link-button">Remove <span class="visually-hidden">Samsung
+                                    Galaxy S25 Ultra</span></button>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="cart-item">
+                            <img src="assets/images/lenovo-thinkpad-t14-gen-6.jpg" alt="Lenovo ThinkPad T14 Gen 6" width="96"
+                                height="96">
+                            <div class="cart-item__info">
+                                <h3><a href="product.html?id=2">Lenovo ThinkPad T14 Gen 6</a></h3>
+                                <p class="cart-item__price">₦2,400,000 each</p>
+                            </div>
+                            <label class="cart-item__quantity">Quantity
+                                <span class="visually-hidden">for Lenovo ThinkPad T14 Gen 6</span>
+                                <input type="number" name="quantity" min="1" max="7" value="2">
+                            </label>
+                            <p class="cart-item__total">₦4,800,000</p>
+                            <button type="button" class="link-button">Remove <span class="visually-hidden">Lenovo
+                                    ThinkPad T14 Gen 6</span></button>
+                        </article>
+                    </li>
+                </ul>
+            </section>
+            <aside class="cart-summary" aria-labelledby="summary-title">
+                <h2 id="summary-title">Order summary</h2>
+                <dl>
+                    <dt>Subtotal</dt>
+                    <dd>₦6,265,000</dd>
+                    <dt>Delivery</dt>
+                    <dd>Calculated at checkout</dd>
+                    <dt class="summary-total">Total</dt>
+                    <dd class="summary-total">₦6,265,000</dd>
+                </dl>
+                <a href="checkout.html" class="button">Proceed to checkout</a>
+                <a href="shop.html" class="button button--secondary">Continue shopping</a>
+            </aside>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 GearHub.</p>
+        <p>Designed and built by Mitchel Chris.</p>
+    </footer>
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

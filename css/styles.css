@@ -25,6 +25,7 @@ button {
     --color-accent: #4ade80;
     --color-accent-soft: #dcfce7;
     --color-accent-strong: #15803d;
+    --color-danger: #b91c1c;
     --color-star: #f59e0b;
     --color-on-accent: #14532d;
     --color-on-accent-strong: #ffffff;
@@ -214,7 +215,7 @@ a:focus-visible {
     line-height: 1.2;
 }
 
-.filters h2 {
+.filters h2, .cart-summary h2 {
     margin: 0 0 1rem;
     font-size: 1.25rem;
 }
@@ -359,7 +360,7 @@ a:focus-visible {
     gap: 2rem;
 }
 
-.filters {
+.filters, .cart-summary {
     background: var(--color-surface);
     border: 1px solid var(--color-border);
     border-radius: var(--radius);
@@ -523,7 +524,7 @@ a:focus-visible {
     font-weight: 600;
 }
 
-.purchase-form input[type="number"] {
+.purchase-form input[type="number"], .cart-item__quantity input {
     width: 5rem;
     padding: 0.6rem 0.9rem;
     border: 1px solid var(--color-border);
@@ -531,7 +532,7 @@ a:focus-visible {
     background: var(--color-surface);
 }
 
-.purchase-form input:focus-visible {
+.purchase-form input:focus-visible, .cart-item__quantity input:focus-visible {
     outline: 2px solid var(--color-accent-strong);
     outline-offset: 1px;
 }
@@ -550,6 +551,137 @@ a:focus-visible {
 
 .spec-list li::marker {
     color: var(--color-accent-strong);
+}
+
+/* ------------ Cart page ----------- */
+.cart-layout {
+    display: grid;
+    gap: 2rem;
+}
+
+.cart-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 1rem;
+}
+
+.cart-item {
+    display: grid;
+    grid-template-columns: 6rem 1fr;
+    grid-template-areas: "image info quantity total remove remove";
+    gap: 0.75rem 1rem;
+    align-items: center;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 1rem;
+}
+
+.cart-item img {
+    grid-area: image;
+    width: 6rem;
+    height: 6rem;
+    object-fit: contain;
+    background: var(--color-bg);
+    border-radius: var(--radius);
+}
+
+.cart-item__info {
+    grid-area: info;
+}
+
+.cart-item__quantity {
+    grid-area: quantity;
+    display: grid;
+    gap: 0.25rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.cart-item__total {
+    grid-area: total;
+    margin: 0;
+    justify-self: end;
+    font-size: 1.125rem;
+    font-weight: 700;
+}
+
+.link-button {
+    grid-area: remove;
+    justify-self: start;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--color-muted);
+    font-size: 0.875rem;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.link-button:hover {
+    color: var(--color-danger);
+}
+
+.link-button:focus-visible {
+    outline: 2px solid var(--color-accent-strong);
+    outline-offset: 2px;
+}
+
+.cart-item h3 {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.3;
+}
+
+.cart-item h3 a {
+    text-decoration: none;
+}
+
+.cart-item h3 a:hover {
+    color: var(--color-accent-strong);
+    text-decoration: underline;
+}
+
+.cart-item__price {
+    margin: 0.25rem 0 0;
+    font-size: 0.875rem;
+    color: var(--color-muted);
+}
+
+.cart-summary dl {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.75rem 0;
+    margin: 0 0 1.5rem;
+}
+
+.cart-summary dt {
+    color: var(--color-muted);
+}
+
+.cart-summary dd {
+    margin: 0;
+    text-align: right;
+    font-weight: 600;
+}
+
+.cart-summary .summary-total {
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--color-border);
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--color-text);
+}
+
+.cart-summary .button {
+    display: block;
+    text-align: center;
+}
+
+.cart-summary .button + .button {
+    margin-top: 0.75rem;
 }
 
 /* ------------ Responsive ----------- */
@@ -572,5 +704,25 @@ a:focus-visible {
         grid-template-columns: 1fr 1fr;
         gap: 3rem;
         align-items: start;
+    }
+
+    .cart-layout {
+        grid-template-columns: 1fr 22rem;
+        align-items: start;
+    }
+
+    .cart-item {
+        grid-template-columns: 6rem 1fr auto auto auto;
+        grid-template-areas: "image info quantity total remove";
+        column-gap: 1.5rem;
+    }
+
+    .cart-item__total {
+        min-width: 8rem;
+    }
+
+    .cart-summary {
+        position: sticky;
+        top: 1.5rem;
     }
 }
